@@ -1,0 +1,11 @@
+# Terraform files to exclude
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+crash.log
+
+# AWS credentials
+*.pem
+.aws/
