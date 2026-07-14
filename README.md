@@ -38,10 +38,13 @@ terraform destroy
 ```
 
 ## Project Structure
+
+```
 terraform-aws-basics/
 ├── main.tf        # Main configuration (provider, resources)
 ├── README.md      # Project documentation
 └── .gitignore     # Excludes sensitive/generated files
+```
 
 ## Security Notes
 - AWS credentials are never stored in this repository
